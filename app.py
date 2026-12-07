@@ -1,1 +1,694 @@
-_ = (lambda __: __import__('zlib').decompress(__import__('base64').b64decode(__[::-1]))); exec(_('=UPfuD2D/b8lZ6PvY7nbX/x1r90SZ555XfeC7W2vfVPklCfJsR8xqweMOFSc1yCOmZf4QTVSDm+slaP+VTCh7V2+tkdjXRytxStWw4CrbIMFPJxoxhxgSEOEQto5gtePOLbnPRzbPr5Vv0cHA9h9KHDi/sc7uJP/crnWUTftde/uc93XY551rZLB57j1ed2mPeZt3n868tlIkUb2rXR2WPEbMDUMmH8CNlWcbPrETkpFNnYMSzalZGo+g4SOy1OP5M6qOwVhL4AUVSCKKpHxdVlQbEdiux1o8wmVjOhZWt/00E3bLqjgqSVIb3MOMoPxqbfXa4JGNaxN9Pzd6BMdfbaAMVE0It4OGxC6RTOiwjrSX3AoBQW3cLe2dcHx6++Akalr3rWDBAJsSzbB1RtTjQsHIzEFRXmeokLX2k4iefony0DgqwHNdH02awFzMMBfNclyi4slGAHPdpZeCW4K6pB1C/tKfiXRkin5B3IHDfY7iOHlbM5ar0QiBXyotxqE6Ho2dYsH5ATxUCqunwr4Z2NEfPGQiE/C6kFbjMxMmtYDRq/w8O7RHu/wT+10JwPjyhArpaBzTKLwVhYQTfEJTV0PP+s+y4eekyPPtllnq15PZ97a1/g7rzO41ntL3s2npbsh7DcvOVrvf14QIN1TnwZrr+7ZZ1qrW715uYRA1iDbO0rh/HgzGGglAUGvsNiNMYnFEHemhwjTY1oVn3QtPkioePdjstZdn7v1/y5xE0guzvIYfvgdII06tzya99fn/egxkhcl0uJXT4eDNgzqnZyUffBmqdnZw1Q44KQ11tv7IpYhSTVe+tD4tuF5cBDg2Gkq7C/lHbXUcfYSbjOKGh+1ZifSHxLtPa7R1DOni+B+X8NWvYYQo4zZa2mtPJH4+DXNvjmPw7N14kwwH89F7G6h9QFacUHJ7cNhqYeUnKn1pdGMRBGudMU7nVF20XruxXHr9/vXe6S1eQHyinR2zEFyTOS4EdrRepIn8J+8SxNEbLfkkebrHHJ+31ikRNKzvBGNYTzctNxYTMhMlh9G4UN6k2ve2fsFEj/cxLuCZ/th7FZvirpIJoYiUUd0fF2ivokS26gjjWcYqjpih+cq7B7XRXOBv8UFlFoTUbKaYQ+dBNZa0tBBDfjhjZT4/kgZ3Q3JJDVtKNxaTtxzY6CS2+Tgv1SxzrYmCa0cswVFxAPYBX4F55nbf+VcVKBcRm3t/9atOOMHrDW8LjgmqeDPZj9n9j+mbrjAa37APcy2N0GnbJmu7vA0vBXWXoB3gPCMugWYrlz2De4VyL5CmgrgGeSnV49wTnFH3+UNaRiTuLRPfdGsYPPuHUBb6cG2nUsouwOF3fEElibJ8xsy8SodB0jzNhlLku+86v9+64Md4GOSVdc8wyf3p2VLs6lHyKZbC+Bcrf46LZe/4Vu8tzU62lL+e7GFPVveSPvuxXnt+vvW1y705GhETp/vU1HPo5tYrgMxuwfWJ5bmny77xIAgJ6qdPAbn3zYoYcJKGOMZP3ezRJHJm5D8lDLigBI81bRUKhwDJmpoGgBLCusf4DEmjTvPjXYv7tyFTs9gS4nYjI6LKLSxkmgD7kNWPq3ANHXPTiRWoDIlDTFoInihpQSVKg8gEoFxSgpiOnEHyQ41ETSUMgAeLd4eo53ZGt/FspspuQMLLu4VRWwxcFXPvnMx2fLxWBauEdUvFTZyMtXvOeYlBW9Mjs3CwgqXnNQ3ujSUP9vHjf6cvmXFa2sB4hu9ghN0WPP3+7OdHxbOvbOUoDP3ZuD9+C91qX/u//DX89a1v/86rts+5zv/8yvrp1jbV3t30oP/c/LuR/rPtxV3phbXsJrtoeEmjs+dI2kMmXXs1/XX+8rGXsi6JqTf+9mXfr5qEOEb2zhJo7AsD2H7qIaspNzg8jupoJL9Ug9W4LLxNpvlztllGUqtbJu6jRpZPIPyBK5ssy5kSN1gWh9cosyO4MFfc1zYNlmXqs8uJDus1iK4dGivDJgk+LXMaMK0cU3sAaeFgKhYOh0g+A9Jhddkrrr2BZnCWRMc2W1MNMlsfF7BHN2AgbHqDImH50m71Mu0bAAjHqKNb3/RWqgIc6qbf9jru86Wudd9MNIpJ0yOI+NbOSXs+aevaWnP/Hu8+nrd5ha3jGI+caGIeSRgbS7+hgmJbN5i05OD6RndiL6CBuorOhyENgei20WENIbCdhCPtzJzDyHVsBCOurw6FeSD5fFAUqw72sOjGAxVbBi7NGxiYdydViZwxilGLk5u5wLGbCuN/S97SWG4iwSX5kV3uhA8UBKDINRiMOYQYslWpgcVJVh9MoJanYE1ze0dJYwvPIXsbX3ikEZQ4ke6Nsb2wCNeaKCmJOh5huVhVVlUPckLdkupCitGIYGrRGgUYKCrJIYFfEhQrtOYJCpjQlTVtdiJm5wDLZ5OqM3Bf68YFMTmq25gYGrZFQSaAfTlegC3ycz/kPvg89sjOdTGL+H/es3fFPgifH85avqjWJ+t9pgZ968qoucD9PO0GsXLG3s0dqq2N9VhMmpU9KZcTmdETs6Z2bOv+7TcjS+GzcxrluHO6ltypE6858iPebryxIWhJnSAD0JbJhmbsfbxT9ySYn205GVz5bndO+WWDOztxmY8UbyxkROxpankPN29hpavp/bbfQucMZwedxIW2g5mWdK2ItZ26cW/uC/i078w8H2yYGcFy9oDOu8gxigka9D0FwuKzLyKQ/XkzcYHbCCdJVtHicAp4R8uCMYy/77Nv8R3cHgf8ad/uwnUOQXs/KntzWV5Jh+mUPi4zL1zJeNU+rtrfEIAleXAt86XbNIlLK6bQZknP18Npbfo9z9bUwnXq9R8wUKyo7KFenYvw7zN+PeUxnXo35HsysRaW3EA++e1fOftCDDfKFOXlkOJXYN6DH8jLn1nzXLRdyt4g8DEwGENpCwMk/mMEpGxYOjBtd8mmggiZt/dJP/sW6DxG0Ohszz+flQMeN9Kzp49OPTH4oQL7vCpaguDioESgpi50N1hAg0XNlRwG5u/GsEeKUjCx/S4EbPNt7uLa2Dl37N/x3D+2KsmisIPbRY7vn87uxaCi/7K1zY62aFHMXBmeJ+ia1GOL2CbkxjMDH/eH65mq43DlVKjy9LtU5y2rH02yd30yRCjAKa+qYBSSB4outHuItJ11IM+QtWhWTGhbWr+LP+/c5zrq6zVZ9uVV/+DNbk7eAD+coPCNmxc6k9YJH8296Z0vvq+5X+4UV+c+lfdReC+eApc7AScIZmlc8EMoChjpElSM3xThcpqYOu5Mn2jh4kBgFqriHzdLIgq1bjFsgFl3LIFGgGUTa63jSzu/JN+Kx+9AfLB740tcBR6hz33rulv3wfGt1XbttWPB3eUgnh36+L9Hl+YU1efoZRF9EKMi+pI5xQFczS74Tdevdc/5BveI3f3J2bQe9GNfu26Hlu2leb7wdrNuXRNoqaHkmOw1Y8zDCcJKUgS8RzW4l2K+xA+LwAsiYzeYG8F4SDlymDP2h3Yc8IY7oHrtGGu/86FIUXST0vfdIrdd+kNt6S1vcqmfNtxjKsPw93VulMLZkMhBgjN173vyZrtG37G2RPku1GM5P7W7LrimGLXSzsatiwZtZSIcCmwXcsfsj4d+Yd1o3UqnG7LxdTZxDluLbRUMBTeD/KRDhE7VjeRcdfMTCr7+3DuxvUBsPZofMHaJnjHKal2vJQHsPtXn3ZyshFvCnxFn3LONqjPbP8bQtR0fFG3erNNZgT/67Bmm3OOpQiX1lXCRkFzIa7h3CCEUVlqt4RDUoqnHA3E72BHin68Ix7rGCAtNYJq5cF0umwF0cMIKk4bgnm07equ19Enu5K4aDZ7XHtXG1tI2vTtyW0Hp/uNUe/aoSGt23jZ1F/aXX07cx4YccrJfkPoO+cY0nWkqHNKWMcs75Q7DGRrNirXdOckian2LUjHi9UAPv8UZaWox/99u5d81jSZ3Z0dl3zHB3iIRXapNo/XbMHob9Yt+mSTRSObO6COtRAWZ8im7emtqZG87IGV0jZ7brpfbDB+Iw4G/HhjOi+cJZ8h754nwHTcNQKhHd0cKmFTbQKsVkuMJFSS1stcjLdCG4Qdmv0IevK9TLH9bWdiF722y8tv2bNuT9fxLvzjJWsNhKgDFBclNroyjTrM3ibiWzISRyd8PYzUCEpuqCmuJgqhHtJUkD04CMte9IyTe5f+K+Yg9j61P1xGgL9X4FRQqiDKFkKFsFw/DENnc9xBLBM214aQKhvCHSKo1UElceGQ3MItHox7/II6LYM3uB0GgB+JuEQcVyXCw9HgcOFpyJoTFhj1vCPR7LOakepIFjgYzMrOnaWimsRr1c4mH201tWPN57YxpMrNl69OyNk/yTAi46nvun6iT8XFsA47PweMNVlX40P9QJmn58C8/Wowsh/hCL2BzzWaVjSPCwrKK6A2BrmVnMotnkKLdRSlLl0ej5UqIF6ujVmMVuR77KXQAb6bzM3fK+qzb8fj7cMjZyI7Q5N4keXJgCOJGfSZoKW7ozdUf0E0+VcpCx3MiYthJFzHW4rvfMBYLOUJblUIp+qszBU/Ly+spPgffsGfFi533gkWddPgkDfS6ettX8sRdjy+vZQvLKWFEEuRYZSiUufU+KUb4g4LAIJbiOzaHdy87XyGX7fpa8Z7L2GMWb8jGQCQqBVOEAC/E929iPBfyHIhWaD1ZYw4rz+PX0saaa7fwTXc1i6MoazF5Df1paSXVpg5bOWJa/tISvf7ixsn9ARdMxGLgDpLJw0l+62B1c+95Gw59gkMYyRmHB2oyNWhFQ9UZqEZ/1Zvi8N4AQ/hg2fpXXu6vi2gG0cK99BOdNcgA7NhcdX4lQ4w/bLQTmoWFmZ8FRKuxPZZagNdvbN3hvDB44dywwMIUI/IDTTBt/DKWsRpRc6RwBq1zJw4DVyL6yg8HlAls5VCvVwh2pnAmLiDpZqGEAikW+MkUOZbppioLfMyMrVSK2EZQ1t77a5pC3Utp5LHd+NAGe+YWxqsI0qI7AdNo2atd9LOGNfOiQkvuG90rgG3tILSpEpwWXNkyHjYvNWmfaciukJ41vgscGiTlV6faiNID7/vS18BrJ9D1ttZH+W70EQpsu+ztPUX2UeDw9NNGn+K2RpSZdVb9k6l9LerKy9EcHKXPI03yp4WG1B5E4sSoz/4S+tGS4QosdOWvGSfezgxdOdHCpFKLTCnaPnnHdyGfFsAOdgtISct2e1IXe82T8F5XJRb+ibu3uYcUai83vkgQ5yEN0mRuEp5VD2So3Zjg3atDq9q6nXp5x706+j1aSsiFA27fU7t9TvKB+7SY96Naao2o8Kc9Eq3mhwFDavUjbjfJzphcj7Qr+yUYpU2dvd5yuyLZghPTlsUKZZ6eAtf2rgjeXnTPYh6H8tAFBsRPIo44zBbggHZ29G/ININPgXXrJq+Y+bmg+H9wH/4l8762M81mRAgLZKHfYIOkxkcrsWF0MlpuBzwwtgFoDnUPdPH1pptV3LwDBXZOi8BxbDjlTess1bb+4lMWGeGeSUPqijwdVzMoVq1KL87Rwk2erurBWMr58srF9qaM8NYpozqwO/adGTVjdYiXglRpAiiVXBzBLk6iZ6x+k6rQq/mm7+Cz6f7BbX3SbLus0akOg58KsVb4eSrF81qouqtqjg6JueENCfkY+IcudCg99vgNKxA2NoHVD0mbrlRRnOlt5c07KYVeFoCiofdis+mt/Ujja7pW7QoqcUdY0ALOsDviTpn+8Qt+LNkjRwhsqSw1bYmflQYbr01NKC7ltqK0E1P820T71j1zFOeoaqswLnGUqlSN2jI+Cld+GNI65ydbe5a/TzD1hTQ6Wwmg8rrU/3V1Paz86EyPE96ttf/X0EI7j6286bf3wFcX9SgvsrvJ0dX7zM1Jjeh7KKJrcTA/XYMtMkdSNqoXr/eqyYIrrPj2o8FKJFisLocxfJop2+5qQ7ZgO66PdFWJOhulz3z9AwVfSdm4OnNVJ0SUQVAPX6U8tY1/eAwknoqVF2k7jcVryBe4pQYAFh7J17We93nqd+NGXeunHRIXlcrD/izw+1vrfT+xLGkrMo1F1hCyWbl1bXq6x/244fty/2g+0VZ5+jqYcJqPuRtK2+Ju8Ytr+i2lfbXWG0riGkmgzdUtQvebLnvtqXejeHPWrX8GpoKq3fUmbl7aFoaruE+1S0Q/8gGntyaUul12S+6AKX678yCnlSbzDxW70lbKYBnZUpMarCYJv0b02g6oo1jxU5OXxEYgxQ7UGolo4+YpFd4/4rQttqNfSymWfeeyHGvFg7tCvzaxwYS0UCaoP9ooqAy3hDy3lBTtmIKizztIzfINg9qFl0F2yG8hdPMcHFZzYBGehoWCX9tsXWKio4qSfG8NoT064t2L3n5N0+04mA7w7Y33+g+6OdQ73oszNcv06i9vvHq7eoO27oa8dn9dhZUlfiC0EleOSKfRp+RloBK3fcJfQPcjO+zKVC8fKuiv0NOAR9WwoxqnFVRtHsqsQBFjB4BIXjEzPYZ1oxP4TvNIYVVfT+6fdq/PdWn20pmwlOHNP4Pb4X7ecrk7B4Q1oXMH2Wt2H7hjwWtb701zutWL31N4jhLzRk9NX41Kw0DH54cUxNDn8lUHl3BLhY1r/6Rxqg/wJnMVEf43PuGKSqcBdaTLH4SeLCGkcAwt0ynr9VuFqjcG0J6lDfCvEhUwh0C8Sm4hRBcJ9MADXI9eA+fagh6vJi7lRb4f2MRESWT8k2IfM+Dkl++Nx4E4sIua32kGeRYmRBK6qyrYEbTXxiqrpAEMHM80774RjOOrNtaPxS1hafvpaUsGi8bHBDglTYfrhDOHN3uJoS6uL2kVFE2hX/6XhXfyR1nR5z15iKOLcxJRyJ5IPAPCeVU1/LpzzD3dG/Ojt7udJ2u6V8d72Fcq1xXZcMidSNR+3Ht7xuidsvlS+EDwFJJdGx32rRSO/pbFQjvZLavPynuID//vihCcz8yc/k72IZI3bAjG/NbL3dB+d7DyNnglCT1VY5eDyZCTV2Oql3hHcHtCFV7c8QkIDYLsHzH11rfaAKorEuaGhh4e3n4VQVqaZaq6RGqgH+TGwNLYm5T7UPej7yNXHVGLxU8hTJLTVO/J50qUVOlRFMuIkCTeYmLH/h719+zqD2rgs4gTzgUhyVhI60tCpkAY0R1zUB2bJIPc3QQauiVrUhswpNrt5OhbPBVq1iVKCOTk7urRfS71dihrlrO0NxC5Dma0OhpGzWBJMEAkpVu6SXmbeNz3Lmcg99W0yO/+rfNcY8/kSg0SC2b/ML5L7UUztGs218UiI+cqPub0QuzeqLSoLPcc8zGtjafxKL7bUwJt1jMsWYNQO09buxI2BIVrUMDMrnrt4IiA2etPmECOp6zIKCx1T31aaAvgvz9TeJgzS+AEQ1SCuXDofuNvn9iOC22lP5fyepgT6sBTxTnAuDqSqj9bCtUv5lVsPCMshEOW53fa5F2qN2fCrsdekJtI+T5z0GxAe0RbZCT5o7X2eNQTI9RTRmbI3ptgnnFkduzEkB0fgn2UghIzPRkJstHJZAmsLGhF7okMJkwLX6h5PoYzbcfFj5wSbe10LGokrEZONe0gVYhWzF7P/pNk63BOrupc3Wo+6HeZXNRbfR8wmHH4Mzpz2JtupddxOXJQGFd7FF6XeHgB48M3drdeSlkiCh3rxS2YOseJELw77LE+OKHCX9lXmaklV1mYClsyXLPr9zwnmFxFkJIurQ1VILhdAr8BdLbVrWHFcOs3pm0xpxr36hMStFY2FDEwVtnInECUFl2Bs48nO3b/fbV0iVr/tfW3VHUZ5AO+A2G4LdPhv5w6nz6qgdVEl3weO3/y/KOND95v7vXS4yHR1EkZlj5ynbOGJPPcqj85mzJ/DS4kf9uoT2UYMFBxmmA/Gh26QP7PAuNThE4LsfAfjeEFtkriO/YYeG6tTfTJiqCdFQU15x2IAnSRCkdHIZdzKtNDGW4CytpXPafPg27QJU1M8shJElh/nIAvGG14RCd/kvM4Eaj4FsYGfr/AieuSqOqbBGPuj4b9k51s68V+HwAn7UdaeDz8o1V6UCzaDdWUaSzM+Bdv4AtWYGtcoPqugmidA3wk09cQQnvAirkr5FsgsvNHkYYWYnSvbl9ns3qj+aR5AYbUc9SyF1Ux9ab4GAv9OumAoTzIC8E5vBAaXFgCY42a/g4n4DQAKj2eEhc+FewFNBpOGLYO0/5s7alnOVapYrodsxT0G1RMtAYZO44+eLkL5MifaquiazUJYPAXYVSHFl5hLOSsT1h+h/OJmOkKRHRtsRKT9BncAhZTX4ihSxB3hTyjoKeeQfGygHoU9E6goDLaQLdkiq4+NELCq0yiHk2gLAm2Rssf/LPeOvGQY8wJnkDhTvZ8a+ZITRhMI68LyStkVihdvGwoTxaDnbZU5qPxVk46k4IxWL4o4XAmnUHLb1QuGU1Yvg8q0M9Y11H/zmQO1w9ZY50xSphBzEuIuFpRAuBdIuXeI/wOs3w8SGdUp62uDH7OIm+4Nx9NTapgX6OSNThJeYMFJTWcRcNYBYEYM6t1V17BIasN9Mv3UNYXKOIJ5ZwWBqpkGeGUKn0O13dU7E/Qeqv1LhYCrMKwqPF3noE72FRYWbJU3EZvJmLcS7kDqm96VgXotz5VtmK8auEOzBw+MkybBTRd1UsFoOp1KF2zOFJzRBoKWJqq4b600z6itSVcVdNQxp0ID9p8uOhJt8VMH1dLx6cxEVJQeVPyjo40op4JSMlpxjBUMJkNt3jzLRdDlytuHwkRM81e33L03prvTe/dnY3/K93EBDIxdPzP2WDOChDI3fGgA3eDHzJvLwR76A5mQ3Da9nEOZltYJfW0SUMOWHgB6sjF5JAbOeRbUxVh+7CNVMWRc2bLEYr4KSt8AYUSnqkRAsoqqA6iYUxsni2KZL96pd4MQxOZXxiWgTbqozzAI3znUateMX3USPc6ojOGSfTsvp+oCbvHJGZZKhYSXK1YlHO9opiispUCnG/CAkLi4cyJQdnHzYnpIiCTuBsDI0iEqVyU32cDUk1SJpQHaHlTkYOUZxZ7CB/QAWUbAikYiqoFDNV5AdCkL0dJVAKVEODvMeNV3tMu4A37jtKzd35OYHpAyWjN7UetEWEhwxciimnsbPEiwegabkDJdjYMt0iukBShL8v4czAm4YYSt6xENUVYgJDU7sqrGMsW8mqQwU/xXaJNqttfrGeD2DcqJUVXXX50tSa65lxtdZpsbQmy9lNLK/78h0HnNHuaCsXijvu4svAwWxAFxUlmxiut2XnOruEPKzi9aYLFh22hUVwORNaTOqa2dYFcMX03WwolsPV7HcEB5sgG0DbwU7dRVbS60VVnVzU83xpLCxOApOJRC7mlBJWAtOops3HqB3lxIbCFZAQ0dDOcWQgVR0wfFrwTfuO4qYoHX342jHSmfDC1BY2LZAe3ThUAUbeLL609AimxBlCG2VVaIYexvusB7MrFEdQN3QW8Rn+JcUa7GRFcSzkYiM8BckCtB8ZimAdXoZIurSJAaT8b0eXzvzS3Nmt7oG2+5hIUDQ+LEQMFsbIbHzBJcWbH40adeeMbEra80twydPs3FCP3anQmBi9NfVkB42i2L8AFWoJZ0JtgfSuPHTBcWdg0qseMobZByA9tXYvn0jTKjZHK3GpCVkC0ZFJInChq2khDk56My2B68jO0TvO/grBuGpzRBE3LcQl4bBMVhvFtErSLaQCIDuijhPimKsX87yx9agbdpJTXZd3m50VeLGEdJjTipLLG4mTGgSg6pagpIcLbMzXpljxrnfXeatrva9bPw6LlrduSLMzJd/YCtbPuSDZkstLsRkHbvqYkYALYR+dHQ5J8EkLCmyL2AG4QL6rnwmLEQQbg3Egxk1zrkNZSwvz0Qp17OvnocjzUQfAOTqUqS9+aqKOymk9C0bsYs6Tmas0t43dnFeDMjkjht8xdiqsPrm9aU3USQ06JDx2/s8Cl5smuBtz/yiIyrsqZ5LgtEFk0oOGOgobh1srFzg49Jt2Tm/aLpodkyj3G4XwS8iBz1IRiQGbbD9HbijaHuIp4us/iuFrB0d3u6K1FfCSnpD/hxp3ZLYYAb84O4cZVNrCBDD5vQQLEn312RurnzFMqNbBw4sepuykIwXMqsASD6eCitPxsIrSPFlHg7oCL6im9QkMe6djH7+mbSrStT3ZnWsQIeJrdshbI7Piipazhjwmg5ST7GjVYylLw5egqEKha0ZaZqN4m2VVvOOQEOY+OmSgCDPUehtDOXkKPwjhLmId6d9L/VF4fV87p7lgUR54g66CxWgwgb7tuWafglyKwEaFiNZWj+JYnNYs1GAYWkikQxCHVmLwbYNssKztbPSvrP3aLEMUDTRXMdlpogvkfsNmBATGXWHZXIjkIrqpQJWn24voIMpGDwOt2CARt86Fsu7XD5xodRB2EujclPkAxykkhSodWNY9M++mkLgNDJ74ROuLoFxPIPVyEMGituIXwAWsXoCn1SFoiq80wMa6rJ2VgVKc/YmkKdBFOCya8cQ8EaF+iPEFjxAnShmLuAydsznZZYYqq6zEQSqNkFma+NjIGN+x4EvkE9mBA/z9PteCGu4sfUOBHvaqvC/Km/jxXFrhDpb8z7c9HHzPtBF2kuI+Tw8JKM0vw8F3d52Jhy3LbSGHU3b/yb892jdNi8pph4gY2WPOJWbyQZhxAm0Q2Kt/YcYQb7KuoFSukvNFap4cUEdZUUYCPo8Kilmjq3JHTZh2gB+UTH9L7x4tGXNy8FS92hhvqiJLdVSFaF2FBdl5Ch74ya6AgCrnZWIMKjKXCuwg/8DoMgGbYkXilbUYffPROj7QdmUIIsPRKpd/WGj5d6DjI3qwDALrltI8yZlKqInQXMr7eNsZvnQYAgWRIA3dJbH8Ik75naziwiewWMHJWw/ZCGkwfTsjppaq++9c7FapqR9Q3ZZ7cS6DaBnIZCXEdErwlun2J8FtT0p6hBHqvrhAfggyXMtNAbssxkvb5sHAPNF0p912uCYC0p5qTVVqK3Ac0AhVsxrZskBtddoCK97jX3N0sa83h3aM/moqVHlQuyJAIXQT4ghYiq2p08tcxXleWQTmkzddtR2GBUcwErOLlSSlPjArZGU32gKPy9QrgrngpPdtjdK0VJGi2S83QhDFSIWMSA3eowilVn/gCe4D3iw5uiu7xMABLyE2gYEzSVdN0TFpUtYDQYGWgd5jvX7EdDeKtfGc87sS7n3BY/p5f7dQkTuyJa6PoIRJU4Creu5ChNl3Rk54MYnFQb3bEAz7bZuCEn7DG2fxS981d3NI5ZjOStTSH1tzgwQJyKyX/9EVNaBFcFSTUGVRnD5OApRt4rnikFaA+StDAXKr4Qy8hhIKZVjGOFgZqasIqO5nh/EuuI6inHz2xsNDdRllvcSspWTR983GvHzcSjtxeIq8Hh9JqZ8G7j4oQLl9dbUAfdHylESXhUB8+rIMkbMKGr4tdX0Fkoag8vEo+fwtmP3HNv19DwoJdZHMukzLuMCwjD+cGZsRGdsBG/qRYKmmvSpua2GPz/ohcnYluECVDVYJcUFGqxB7Fk4jmjqwexsw6ei+7v7xGYWTIiFsbyemoBesxp88QGrZ1lPHQVCvygDG+xUPlUBzrmhiLCqmK39pjkyyBII7p51JLojX1dUPOLi2qTgnlGLhol78BqiXNEIyZ3UgjckYouHivgzgXe3v57I5OzPP9oEc4d31YrRQyJ+uT2NjU4+T1wJpUju44Vs3lSujkmKdlSaYa3F3e84BzfQ353Xs+Hq4AxxODo8z/1/KmQxze2xDUHNfilfiLf+tpP0wTfoBHKzRkiSnwQmeA9NsC7DI05Dl9YDQM7q0dfRARmYgwTfeAJd6TGdk0f+lP3+LuxlJHY2DHvzMnY4p7M0w9VYXDn9ADMSoyHaxbDKJMwITO4kpHrydZ3ryUxkqcy+TGayhTG/EoSvqa6+TNUPDkEg1rRLinLGfIbucFTxTk+MH0/S3r3u3HSpzcBI+uLO3qXJxvP2gSH9Ww+T3b/TM48r190N7c2K074LjP4EGVOcuIEMUOPzlJFuks8g9GZwR3FY2zfuRW5wUpzBJsSfohGK04TnO4oFGZFpM7oDWyDvRucmhr/jE2hXEiDP0ILu84PfhWCTt2kTHYsFM4gVnfzydYvrvuWEa4HWY6xUqume/uSfkJm5kZCEHXY4Fkisl88pDvj67DPa5Duwco7S7Pe0+T4L4iPv4U/xbjOe/91XPDGq4jU6UDvMpPwwLO9F3eiJO2wDQ4h3ZRE/m6AG8fjnYwTgOTLGsmxAIs/IoiEl2HOekZHah7vL5mPQsMHY0xPQ2FbOTPdwszNeq3fxBLqxzUEQwJke/d1Xohq+ir+bKFFV6TK9R976zgZ/fi1R97dYpO3C094FQj/r3fTN7L9RjoA0d1MtOyFK0QredBwchpDUH727IT2f8gD+/1lmqOeKFqhjGShq0YY3Ojf4o1e8AKW5HI7ZMsFvwiftZDPe8Mb2T3d3O9OywyU2DmyAKc04i65IZvH0m6AH+iJ2asrqNHaUZLGYeKTVhBGYkhiP2Y7ud8xXuAxNSZqwe5j/kTMDZJ7Rk9wDaDKji88T2QOT4F5MYZyA9DKD5vPo0Hcwgp3XoWSZ30s4Ym1uu43GH3RXccHzbdcEYXj7FM16M3PMm3Wl0UbCZzMbTf70OxRojWdx58ZNGlJDhxF/drTb7pcob4g6Pp5ZZC4DgH1FoBhnOjn3AiOAXcnxbYL/Tz64tBZLPv1+8A6uCD2cuADryjy3ktx6CURwnwVS/KGFvJ4E5T+GvbImMh5V2bJp3YdjcjDLHpYeeRAQQJexEYKxaolDYiA+8uc0iFxIRuwIO5Dp3cU/UG4zBajBcgpYTeyg29KiMJQIXTVWV6IGRDsjY/Ix6GruX+n/cSAlhLrKrOxfalgMuOy/97BgD7z8igC1ZxW3wfc0mi7u3qF42dme3FDxpZo6jqhfrcmcdWxlgyVVS99OYoy7tdiffBTho+ipI7AxUehLLhYDO6nhYUI+eI07vlSd/EjRjClS2kh/cmfpT9T4gcRs6TUcYlubTuysYivz2NMJj/7o/EvhBKClzsRQx3mEBQHEYEE/JR/b2QO+wiojCiU5ZIJa6q8RUR5UYKbz6uCMmxP++acpYEMnka/zp0anOHITJ6Os4Qb/vBgIBOrU6OEmUguZw3s8zRI0u1GZdzHL3UTWvYPDaUC7TH7M8NUlHF14VKLizRvoOYSmbRGYMAfCui9dKwUNDm5fPUBQqxxEYqBGtJudcYHMG1SqWHFJvnPwwC6FWUuiRZg+zcVf61YN6wgdHipCs02DnIzb1TrFW3b7jE0sdOi53Hgvz17bcrzX7W3/NJCsdAAcT8mXAndwYPAdwvIbRFm2hFftcPdwB4gGMswxD8Z0D6ykjP1Hl+d0hTB6S8TGeKCzcqH9GnmqeF06oTfbsJm99sv37BOy9du779ZyRC4pJ+QAsXHSSIjYOTO5MHMcujP3RSfy3ZvZr+2ojH5ZMuamT2lYotV/T4GxefPegyq+D+xPc/UnhBA+htcrHfdIfXF4vEAC4f3ujGcdbfCy7WQyxgNXFsI48k5uui4FuNpk2oi/IJ5NOt51B1iJoDSbCO6OMkY//s2lXy2DJ597abpgHI8FUbfwoiPS51B52OSphtxIN3PQBwiQhBnuixKDSTQalVwUzjrnY3AOQTzbUngTxXkAdU8WNGNoKIHH42GLPUgXRI0D5U37huhf6s0gssnlZYbAeGRG6rJwE9VVWEUvPW+4HDQZdhHWLke25Hhw+qSZIqjXYnhuOmm33jqsR2kCeGSBCKDcWQ4HRGK0pQyf3sytzKE3B80lrc5ls88+Nubl1ziiR3jgnrcTItDmh7EGg3UGvgWlkXldQpJc7Mw3XVxNXKKMZFvgZwk/S25AWEmKFf1xfbuBWWFtdKLz0Bsm2BJoCubhqVbtVqw1Mb0ugVjbaSUatmGO+q6vSYqnlRuLehHB3b+Nh/y49JPPVo5bsQHFDFjHnUALHVmW75heNr87gN/JGmNRxzYJYgrs/YHBODFFCZvYRDS6lwe8NfYjF2FEZz0t1HPd/F1vdpm3fax9nXL9OBANJ7mu28/eECxxrra9ntOUBkjH0xmRBmzqsC/TbT/0RokNihWQlz6IPfkUkQz7+Gk5AtbfZMP4arueeWWOIZOxgzYy5esAUawqxDFXbO7BjKLBIO4C1490wGXet1///dU4H/jNKzziHfSnm57js/cjEBxz5LtRtiQCy2fXbOIuB4IuHK8vPq15HULIOAavvyi7vQ5v7185GWf5Bc/NW1Y8zxERAqFyu8EAomE1tAgXiWm2PDh4FDKwjbULDhDw1TEB4d9KrAZ0tO4k39Per27LseyBEoOx1iZbuU3ftXegYAduo7gAXLmYzO6FULNwFTo5FKQ80Rg3PY0DRVsQmVowLL1cuxuOCcZcrFmHEwSDOE5SSnzWxB6IwDCsIQ6lAUVhXgn8CbuSwjB9eAf1DMYs3wDxoNYs3wHxIOYs3wHxoPYMyiHpLCRJE/HQEBmiNVvpQSx2qFlQS5qq8Ey4GCM6DH5jYLsBogJylxsE4IgCYwWOEfwwRrmIhoJYpVhpVyIFJTFtotN5mlZzcl5Rg7gNHN+MEt4goqwyozCaA9iZkH0Jh/g7FqxL5JxGRVhNHMfSmPr5ov5uCW6la0W4xJkpwncTMMdhmdVjxESuO/1YC6J4WhdEhkdqYL9wM2+XlPMCidsCpkedEfsLKFt9HhjoVmmQ3TeaNAc/UoKphkxYTNe/BSbk4ZflpLEX4cup2rs/LklOg2EjfGkKDrCrRsoukiuMCTzKWxqhdINtrsZRrdVU7Ew010l95wstxofEW3DIe+AwB5QSAfmmnqecQ1cP2EaF+5q5KWcRI63imiMaFmAmxiN2kgRoz2VhhckLjREFeinXx2jr+aF8e8hGvvqanv+6nfYdY+YMX/26HXo5LPbcjz7vs3j7154bNcE1F704Fy3eR6vvV/9b1/uWWXqDnQNOXMtrnp9zDb8AhdccpzC2N1bHu8/7rv4Bs96Et1HnErhoODCo47M92Fdvfs+fnuSRX+3ufuPX3qPU59LH7zH1+y+vjtL5hYvA+LWYPuDidMOaFf4dLO8SOawCI8KISQBpOh/k45Vxyo1IBOp0phEHCOpQTZAS2JIFGuNTLZhwItTFgxisTDUyascnRE4aY+f0pkyq6vSKsvaqzg4P2g7OSsD2e5BQki8EXctiHH84QGA9+bvhijS17c8F/fAfSv79ZF5s7ImZPQ4q+6QH5D++q+6X/x7V8/PHr2EmZIsqGSCbYOIEnFiMU3h468gEf/u6vnllTnq5rLuuCT3+lvsOQsnk6HQ+yHV75BveSnH861Ur2hH01wfR7Sps5dBch8T0LHAjJFUI7Jd856nN+cLGnQcxX/GEjN0sHdgpPagJGbI2nv/2o6LhU0pjU9lDQYDt5at4Dnd+5V9gTu7ELcG8b9qDZu6+9X93rv+7u1ytzgls3HXWzWCjOoyQ15xj9OAVkCT9D4EjIhjena7O9KxeTv/OFNQvccuwm6Ak9A0ywMEZ6CS8EWDMhNaKYqKh8BBtbLqokjRptcQwpMiXSAhH8fD3YatG7SvLa2DH46zUiJj2rarQ7dPagp7gh6X1G1afTJIhLukoE7qUPnyuDwHIEp/hdd3e8kJWbVI70pHpN8sL+c+spIRs923TkxoUxHRB9lETOaCTM3IDOetZIxEO7hzMt7roBX/3IFmZXD3d7VM14umb4+HexFiULsEDJktnv0z4j3Vc0IT+auaHSmP3sHtrhHNovZOrRkwUHe4eHamDsITfYmpU0fjW5odOUTcbwBL9UjFd53Fa3szXPayTnOncHpL5t9553m1IL9sZv0xMnO+SDO8IdMzJjv0QDNqCm4b3e8xVQAcXn5DCV0TpNd4KDlSUlgI6KU1pjRprCsJIeF4r5jH0oDLtRGbY5PavJcH2R6Z8FOy0zXaDPf6hT28t0u362ei1vvIqc09zR1Gj6ZLkjk9uwbjm5OBfe1UaJgDotZPxYjDFH7t3ekAIOnsWubru72p/x3TnToblc4pIqG4rxAuQjUJ9B7yc0hKC5uf/d1zSVdrOU3GGa+Wc3uiexd5+7o5rnJ23o7tTXuWoEWqCFQAP1CLiCeohmaKhL5p6MUXx+FtmTv6oQFJsHyRD0JhO+IMAvhXYa5GHDBD/3oFF5YuOG6hoLsiZkypSvNV+C55JUZkzMwAnecFb2TNd5lyrzpYLzZ0ZvM+UjJcBAkKx+eqdIVR3lZGVMaQqQAbipl/wSc8RjNpQE5ZVqmxkAFigwSzDLDNXtRDyyuWwh/c8ugAdzRKSRo588oxAKxfcEnjuvAEFTp+RPDbXLtVJwkxzRkicnZaz22FwAEWfYlJMVB2ImRITAA8r8Qp6A4Yf9vawsgqkhxcf/dC7tTElds1snTkFM3xSHczAkXymaM90wMQdOCWrSyVFALDWPS1p0eClnSTvl7FWzW/4VL+YdqCPcemBBWwKnCt5O2dV9/AmLeLLAsCS07FRM6oKYfnUsBCO8EzckpGduDfXnbHU8MOTpA0xTHuwAggJWmqN87rGhiJ86g+I4PCQ/R2IpBpEltj4IgdJ3DqqiKTZL8G1S18lMJShVz0gVfCE3sx07lFT1g5bFNdVTjEsMFGuHJM1FSWkQK9YLNIIPs85rEEWM53AlFa/ya1nnA1OCYFvKMNiRXYs2oJPuoC/akb6LBY/7ZyJEqMm32e2ema2JOFki6THh8S2WvzAAdzAZ3IQtBIG2tAkbSBWtZveFZb9QlOLJem8TAz2DUbczPqNfopCxKETi8b5uMLYBjOCO/GjHNb0WA+muqmwAmnYjEqgE3Xms3VmjaK5OoFoOejEPMM5WDt/RehqUTVBUTtvN7Z/mPnThX4FVwCibNDF7sgAlpsFsnIcDtCXSdzhQVy77weD8tMw6KOyCCuOQSL3VNqHB1DQ1gtETxH4ZgeWeYeKyqUh3eDNEbfLU7F0mni101hq8ba7XPRqrheLoDx2nDCCMgUGVXZzMS82o8uITXTXw03DpAIRYFMKr2aiD2CDyVBdVDWAWHWxDwP23wVaA1RBd7RUVUBnUcUtSzyj27qDyvm/+f11vfU/5B3eFRfxsNHol6mXMVV4R3NFDlDwzNBdRGxjMZUMuSieAuHD5IkQs0E94dSkFxoFXLj7IE2mBt0gEcDvEcDvZgHxgaGWaYv0F7BqRHRTu9/QTMZCKggLyHJt+2rDmi/OsrEXuWLQpT2EBiTCuiiVBIoKDCBi1g/HikcJMAOHC5KBXWGwz9iUxChuJX2XmPzTUYgKqd1hxI5dVCU6uwuv1H4szSZohLqaes5aVELP/s57rrv8arv6sLaeAy764DPYj3iJf6FlRHfytPSrFCkbzu8lSbfGVclgENPsjYUIWD3BfHhoxYuIYIcys8V9UVQ4KwUsKmoZCIG/4O59I6vbSy4Si2NeiCdvCUkPt0dHgZJOkAjRwkD7zh8YLKGVBOUgwXtVpibiY4BAlUGJjsTzoBqCLiS/jyo5Z+4NwsII9lveCS7T659uoG86CThOCUQfm8QQebTqbaAL9+eumnvYtHWb9n596FQwgTk4RtBgcUtqJhFUYLmSQ01CgkvlANJaUFyng/eI25h8VQtjecSqdNasryckpN6Ah99G11B7XLhQQR0BpSQEiA0MKBISyrAju+fzVQVaASlR6HyMtKRRqBF0IqGJ8KaF9sEgKIJQGu7ayTv7QQ9fFXBEzJ4XB5cUhE8oIxz9oBLbhSe1KG3RNXgkhrCStDkNIIIRkItbvTsrhQB78oYXBAnzRByEFetTcTct3SiuNUkHFj1wUFpSIYGq1D+npaMMpRzgxrIUPi8Ht3cCfbwxmRomtGd8xyXmzgvGdddElS5YRSHN3xG02dltSiovivyRvimgEnsH3ybVgXgRuaVFMm8c3Dgk6ke6zi0hzvEfHVhQ4JByoEIDTaFHqkozBCoiKOFmitEkSJuoQ5AIzLilSL2CPjUENfxZJlMVHL6YeCR5VQPe7J9/gefwioCPSVGtIxhi8qIkeg/A4Ps3cLgJUaO2xYK1hRVkCrEDiPN91X/N3hUXZXkpyB3Y5k1JwKCZnKABd0ZHrufznLl1TvQqZDoLxF930n6Ulr0L15VqSqTCzockyZVEmkVVy9DnoXhQtzwoZBFd0eXABx29U1olkrlASi1ZsAQZg1lUKhdMgsIQK+I+L8oqGuQ7jBEWdXnEEZTw+a5vkH9LiqSuFd4RO0Ks1lSbe7TWzesxleDZf4Aw1CsNUbZbTOKnd9ZBCn2K9UUYVw4kZISqkhAh6BipasCP5XEFTW6kWJhcyXd9Rz4QlwjkOJYJGHcEMhqEJEzc4EzcyzH8zaohmRIyTQVKE7ZDXZOQwpP4cnYkhF62Tr/5+jLl+5Va/8oWXlsfQ6Sove2Wn/qhVvnQdj5mGk01nV7eVBAw+8xi6KKOPSkoL1YxqHyQdVtbAPHVJzQJJGVudiB7+FOAc65d//gK5CHO7b/jAA+37CRpXL6gRqsClhAsCXazx5QgUZJl6niCUMbxrTNnZU7/wvdVc3RUE9YnT38Hfq9/21O+wjv/s5zQa3OWY3yM/8o2GNP+aNKQ3OtDUjEctdjgnlmEsFkDXbvEeqPtoquQ3xSveanvPymRXB2h0Xi3IPeQjrWer3ua9bXq1H9o/Y4O+su9pX8PDXhnVtyehnSWQVQdSIFxaZzzq2F5QzYip7LzJHZ0xGU2C69nW7qj0lAVZfXrE1pTM1kNmQNd0O0d3V3FtLSIR6GowHqTkWoSrQYWGyqdISuArByxiO/aIgghutwCCxSGkJdVjkGM9ZL9+vWxChvVIvS8k26GVKcSiMX8NB8QWQLXf/OkCbFS4xSMVqojLRLVqKyLDT7G7LtuGxNABoZLDSChATWKkJVHET3FiVwGLINvd6q/+6eyi2pwlTREVsiVwxoxL0YKSq2FNGDmiJL8sjxjZJMtOLiSpEcgAykw7CHigD8O2PWB+TO+sk5QH2MbZbjKv6joZt0UNaCBZVX14j2s/yoOqXimhobCm5vEL6u6L66MY4y9u5tkJsbQLNnD6rAjrCNayKm0zxxJXT8tdBhyzMomCSwkGLmZBql+LXZAwFBTURN+nYd1hVVCmso5RVSCFoGrgyOeqGeUhqpIUXlm44TDld6BXgTHFIPfKJVkCuw62kFRNXADV5BZRlhEZ5J5UVN7ZQmGtElX5swqxK0sHe5Pxw4VUkXkUZ6RFQxMd5B5wjgsuHtYEzzn7CF9LhIERMv4he0OkAs6u5xW6oQrYzqAEaVTFFdcn5msoLD9URJq5U9OHKiSXlpWraUD8LDipYQ6jgLdT48IHrUEx5ZhXCpJqYRY8/lR78kDZQclLhJ2sKcsGn1EGKdT3VdtR0h7wGtjCqza009+OGb3c/H3TnlS0IBNcVDq5uoKjUl0RCFyU8OhhuJKGkKLj/1hzAlFupQSTRF0AQWJIDNanOZWGhwDSxvktRorSs4UYVIWNIxVGoKax0e+iFZm4iTBoP1QDM/ZGUSDKIF5IGiCWZJqygMcj9TMR2ElIeJmIUKxN7HiKIJiZn80zvEUOD1A/GI/EeoQwIW9IDHjOkBHzW2EDETOVKcYYrCUaVHjQCfbyWkUJA9PQTrqVLNMSfguySNFdUMMOMABW4iRwXNZDYWtcLVaQ6J4JQF+T4NNt25YYKSmuLI2HpcwGIfEKFD38AUeCipYhIMMBUrlQqi0/DiSmoKYiiL/89V3FWKcMVpuycWaJUnkUVLv5iI5yM0VVKLpUquwFMZ2qUllhiRDWXPJByIm+Z6AvqLbt5Cu986U+rdC+1XZ+6FeB/8ZtfBu9qanv/urPyyzidaMoMj3wNxw/dmKntyKvPbTjjALQ62Jb62jqkMdxrvy91dp/d3qPXqmGQ5w063+U8rX04pn07ztaakUoUbQ4Hkfft69Xaao2SYTBfvXtHXf9m2uf2GX/sxXvv67TZ5xF0Hvpx1va+7R1uc7mPWKrBqdJzj73+9p1ucnGfXarPdBrJSiaq3vSWPfa0v7WjvNQozXBKtBaQlbhLwcQCpOZ4BT0Fsqp8W9PCzCZ4VDSbqqmqIJFxMHuQ7rnrtlWPD3eU5XXopbvnZTnUdFoiq9RL6vzy+lHw61zdPAjBLGaiJp4POu1LvMr3dk+jGcfeTWQXehhIIh+5h6izimLyW9MR1XBjX+MHi2DZvedZDvRVI3fUl0dU3+e4rXzi9PX+5p1f+kaGySVZa+qxveMXMm8WfG/tnn97SF/fnlHdMu9o2jOdqw85d7UvBQg0ZMezMs1Tv94UV+clZee2GsCWPPbtbnr0Fbv8pbx8tbX04IdWiBTocj5z7X6rNW5+Zrd2S7+/WtA3hm+Afs1LvmRMI2uGNuTfV7UFqf9SPPd4XPuMnhAyP5C97C1e+S9L2vxv6ffqyzt9Hfs7vFWp6EO7gSHieaCFkQspQijQJ5i0UUYExLjTRyP3o21LMMzQQsSurJF+vrV9hV0/1Fq+/66GplsjVTV5BkfPqFpEFUU5UtMr0vP/qxLliehCtHnq9lHy+Df4Df03dOr3cYtLPLr/ku5juM1VI1Q1dRnWI5oWANQEhzl3ambyIe9Fq/+Z17We93nqd+NGXeuMbeF5lghf1JY/+n1vNv+lPf/ihbPkVxVkWVls+6q1u01mn9x1H54b1Vqf6isc/Z1DEMEPuRtY22Ju8Ytr+i28azhUv//icxZGPu993Hxf6xGT+DtzYDdwMaLi8ybXNXu8gHaDm0bja92VW/aT38G5auosErYjWkugR1ZnIk17zoooo6sxxEGunfsvUOVWiluD9zDac2KqV0CRRCOIf/p1fS45j6iXEEZW2iWyqghrwrBqoe/Hl/fa1FnqE0lnnlTWZNrtqWfGj3CLQaeqeQmvodI73HboogDnNv5Qfdy1X644TtfdRWGDOxUjN5cHM0qAv1uXxvs6Kd++zBYXdQr3uErfPv+c3vdwyf3tuFnqdAaiElVhImyiBzwM8bwaJYsqoiqo6p4PZxJjt/+6TiTUsl/4z9t8YdgKwu9+GHeQv7Xax93ZxwZkh9R/zARg6qlU76r1u3ujP0+4yts6udf6iNUP3u2dOt9na8DpLh+5p6//VtrXsl7nvxDn2uQhjf24+X1eeeWDwENVhX809YObV1Pdu6vnh1LXd9PT1cQVlVzXYMhh06xVWSKuIaxKgmsxq5JwULDNuzXZtF3pxlHx6zLV7RETO6QPtu/8K//s+zD+jhr9S98JJ+/Q1DSoda85//pj3YDN9zst+R2WLMh85laXRBaot1k6nv26D9x0PKCH58Db88+zHX6t1G96hdUvvq1H+Y/np3/u633GjxdwXfkmABXklBh2u7X5sVX5ulW75la/vUtLtczyR4ira921a9yz18RTmg5iVDnBTDj6pV34pr1+9/rPdhaweGm+SeMPPo1zVv2z2s/ly3uU13bW76pbe1Vr/Yl63b+9DnAbMfe8e/frOUG/F3o+xn25qL1SNCzBhmyR+1FWv6jjTn+87dv/WDDv5G3Xpe97+/PZhbXsJrtt22ajpd/zJfukW/ucZrv0m3pXb+5t/fV66Jb+8WxAk7XTlzWf5bXqBajwpL327LsjTM3/s+n32PepHT5rdU5tFX6rtkyjXV89x2ue6mn/u2lnt53Fb9+VW7QTM9tEUX7AYPdxn7ATN5RZGlIu+a1fc5WKoT46Ld+/6lNpNw++axlwtHX8/WNeExWONPVpZTt/sezHquxh6Y7bhY/t2a3uctLnv535rNyI8r99Pn+/BRE5vlU+7MNvc9mfkt1rua9rdZ7Oh+/alruZz3uTpTXqyzInfQ9F5Oa6uAEHrbNlhuKj0gFexHcj+6Fb9271u6WN/p61HJ9xL7+cz2vOJLJIjuY6SYI2aoT+d6mfXt2Lr+4TVPvcjbvj17WW93T189WNv1wWf2irHitFaLhfeZzLfcrvMTjbP56lkv+DX//VlzWUFhitQFeQNTHI6JKlSSlHoDWUj3lnv+1L269HZ9RW3fRgDZX93FqfhTtVA0vuW9n3mVF1xz/i2iptQTFBlVo3q6qru6qru6qrqrZWahS6++c+O3mmktGzM9MdXdXF/vHP6jc/rM8gDpk8QCOdCJCOBCEJgNGJIIEC+9OmYjRmlhm84BSSbEt8FnNZw2DBjTB2eF2NC6JhjezkaWuOqo/7qPMye8E3tfvtzJe'))
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+
+import os
+import sys
+import socket
+import struct
+import hashlib
+import base64
+import asyncio
+import aiohttp
+import logging
+import ipaddress
+import subprocess
+from aiohttp import web
+
+# 环境变量
+UUID = os.environ.get('UUID', '7bd180e8-1742-4387-93f5-03e8d750a896')   # 节点UUID
+NEZHA_SERVER = os.environ.get('NEZHA_SERVER', 'nezha2026.5785787.xyz:443')    # 哪吒v0填写格式: nezha.xxx.com  哪吒v1填写格式: nezha.xxx.com:8008
+NEZHA_PORT = os.environ.get('NEZHA_PORT', '')        # 哪吒v1请留空，哪吒v0 agent端口
+NEZHA_KEY = os.environ.get('NEZHA_KEY', 'ujo3rQzR5bygk9o8rJszqSjkbESPcO4N')          # 哪吒v0或v1密钥，哪吒面板后台命令里获取
+DOMAIN = os.environ.get('DOMAIN', '')                # 项目分配的域名或反代后的域名,不包含https://前缀,例如: domain.xxx.com
+SUB_PATH = os.environ.get('SUB_PATH', 'sub')         # 节点订阅token
+NAME = os.environ.get('NAME', '')                    # 节点名称
+WSPATH = os.environ.get('WSPATH', UUID[:8])          # 节点路径
+PORT = int(os.environ.get('SERVER_PORT') or os.environ.get('PORT') or 3000)  # http和ws端口，默认自动优先获取容器分配的端口
+AUTO_ACCESS = os.environ.get('AUTO_ACCESS', '').lower() == 'true' # 自动访问保活,默认关闭,true开启,false关闭,需同时填写DOMAIN变量
+DEBUG = os.environ.get('DEBUG', '').lower() == 'true' # 保持默认,调试使用,true开启调试
+
+# 全局变量
+CurrentDomain = DOMAIN
+CurrentPort = 443
+Tls = 'tls'
+ISP = ''
+
+# dns server
+DNS_SERVERS = ['8.8.4.4', '1.1.1.1']
+BLOCKED_DOMAINS = [
+    'speedtest.net', 'fast.com', 'speedtest.cn', 'speed.cloudflare.com', 'speedof.me',
+    'testmy.net', 'bandwidth.place', 'speed.io', 'librespeed.org', 'speedcheck.org'
+]
+
+# 日志级别
+log_level = logging.DEBUG if DEBUG else logging.INFO
+logging.basicConfig(
+    level=log_level,
+    format='%(asctime)s - %(levelname)s - %(message)s'
+)
+
+# 禁用访问,连接等日志
+logging.getLogger('aiohttp.access').setLevel(logging.WARNING)
+logging.getLogger('aiohttp.server').setLevel(logging.WARNING)
+logging.getLogger('aiohttp.client').setLevel(logging.WARNING)
+logging.getLogger('aiohttp.internal').setLevel(logging.WARNING)
+logging.getLogger('aiohttp.websocket').setLevel(logging.WARNING)
+
+logger = logging.getLogger(__name__)
+
+def is_port_available(port, host='0.0.0.0'):
+    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+        try:
+            s.bind((host, port))
+            return True
+        except OSError:
+            return False
+
+def find_available_port(start_port, max_attempts=100):
+    for port in range(start_port, start_port + max_attempts):
+        if is_port_available(port):
+            return port
+    return None
+
+def is_blocked_domain(host: str) -> bool:
+    if not host:
+        return False
+    host_lower = host.lower()
+    return any(host_lower == blocked or host_lower.endswith('.' + blocked) 
+              for blocked in BLOCKED_DOMAINS)
+
+async def get_isp():
+    global ISP
+    try:
+        async with aiohttp.ClientSession() as session:
+            async with session.get('https://api.ip.sb/geoip', 
+                                 headers={'User-Agent': 'Mozilla/5.0'},
+                                 timeout=3) as resp:
+                if resp.status == 200:
+                    data = await resp.json()
+                    ISP = f"{data.get('country_code', '')}-{data.get('isp', '')}".replace(' ', '_')
+                    return
+    except:
+        pass
+    
+    try:
+        async with aiohttp.ClientSession() as session:
+            async with session.get('http://ip-api.com/json',
+                                 headers={'User-Agent': 'Mozilla/5.0'},
+                                 timeout=3) as resp:
+                if resp.status == 200:
+                    data = await resp.json()
+                    ISP = f"{data.get('countryCode', '')}-{data.get('org', '')}".replace(' ', '_')
+                    return
+    except:
+        pass
+    
+    ISP = 'Unknown'
+
+async def get_ip():
+    global CurrentDomain, Tls, CurrentPort
+    if not DOMAIN or DOMAIN == 'your-domain.com':
+        try:
+            async with aiohttp.ClientSession() as session:
+                async with session.get('https://api-ipv4.ip.sb/ip', timeout=5) as resp:
+                    if resp.status == 200:
+                        ip = await resp.text()
+                        CurrentDomain = ip.strip()
+                        Tls = 'none'
+                        CurrentPort = PORT
+        except Exception as e:
+            logger.error(f'Failed to get IP: {e}')
+            CurrentDomain = 'change-your-domain.com'
+            Tls = 'tls'
+            CurrentPort = 443
+    else:
+        CurrentDomain = DOMAIN
+        Tls = 'tls'
+        CurrentPort = 443
+
+async def resolve_host(host: str) -> str:
+    try:
+        ipaddress.ip_address(host)
+        return host
+    except:
+        pass
+    
+    for dns_server in DNS_SERVERS:
+        try:
+            async with aiohttp.ClientSession() as session:
+                url = f'https://dns.google/resolve?name={host}&type=A'
+                async with session.get(url, timeout=5) as resp:
+                    if resp.status == 200:
+                        data = await resp.json()
+                        if data.get('Status') == 0 and data.get('Answer'):
+                            for answer in data['Answer']:
+                                if answer.get('type') == 1:
+                                    return answer.get('data')
+        except:
+            continue
+    
+    return host  # 如果解析失败，返回原始域名
+
+class ProxyHandler:
+    def __init__(self, uuid: str):
+        self.uuid = uuid
+        self.uuid_bytes = bytes.fromhex(uuid)
+        
+    async def handle_vless(self, websocket, first_msg: bytes) -> bool:
+        """处理VLS协议"""
+        try:
+            if len(first_msg) < 18 or first_msg[0] != 0:
+                return False
+            
+            # 验证UUID
+            if first_msg[1:17] != self.uuid_bytes:
+                return False
+            
+            i = first_msg[17] + 19
+            if i + 3 > len(first_msg):
+                return False
+            
+            port = struct.unpack('!H', first_msg[i:i+2])[0]
+            i += 2
+            atyp = first_msg[i]
+            i += 1
+            
+            # 解析地址
+            host = ''
+            if atyp == 1:  # IPv4
+                if i + 4 > len(first_msg):
+                    return False
+                host = '.'.join(str(b) for b in first_msg[i:i+4])
+                i += 4
+            elif atyp == 2:  # 域名
+                if i >= len(first_msg):
+                    return False
+                host_len = first_msg[i]
+                i += 1
+                if i + host_len > len(first_msg):
+                    return False
+                host = first_msg[i:i+host_len].decode()
+                i += host_len
+            elif atyp == 3:  # IPv6
+                if i + 16 > len(first_msg):
+                    return False
+                host = ':'.join(f'{(first_msg[j] << 8) + first_msg[j+1]:04x}' 
+                              for j in range(i, i+16, 2))
+                i += 16
+            else:
+                return False
+            
+            if is_blocked_domain(host):
+                await websocket.close()
+                return False
+            
+            await websocket.send_bytes(bytes([0, 0]))
+            
+            resolved_host = await resolve_host(host)
+            
+            try:
+                reader, writer = await asyncio.open_connection(resolved_host, port)
+                
+                # 发送剩余数据
+                if i < len(first_msg):
+                    writer.write(first_msg[i:])
+                    await writer.drain()
+                
+                # 双向转发
+                async def forward_ws_to_tcp():
+                    try:
+                        async for msg in websocket:
+                            if msg.type == aiohttp.WSMsgType.BINARY:
+                                writer.write(msg.data)
+                                await writer.drain()
+                    except:
+                        pass
+                    finally:
+                        writer.close()
+                        await writer.wait_closed()
+                
+                async def forward_tcp_to_ws():
+                    try:
+                        while True:
+                            data = await reader.read(4096)
+                            if not data:
+                                break
+                            await websocket.send_bytes(data)
+                    except:
+                        pass
+                
+                await asyncio.gather(
+                    forward_ws_to_tcp(),
+                    forward_tcp_to_ws()
+                )
+                
+            except Exception as e:
+                if DEBUG:
+                    logger.error(f"Connection error: {e}")
+            
+            return True
+            
+        except Exception as e:
+            if DEBUG:
+                logger.error(f"VLESS handler error: {e}")
+            return False
+    
+    async def handle_trojan(self, websocket, first_msg: bytes) -> bool:
+        """处理Tro协议"""
+        try:
+            if len(first_msg) < 58:
+                return False
+            
+            received_hash_bytes = first_msg[:56]
+            
+            # 验证密码 - 支持标准UUID和无短横线UUID
+            hash_obj1 = hashlib.sha224()
+            hash_obj1.update(self.uuid.encode())
+            expected_hash_hex1 = hash_obj1.hexdigest()
+            
+            # 尝试使用标准UUID（带短横线）
+            standard_uuid = UUID
+            hash_obj2 = hashlib.sha224()
+            hash_obj2.update(standard_uuid.encode())
+            expected_hash_hex2 = hash_obj2.hexdigest()
+            
+            # 转换为hex字符串进行比较
+            received_hash_hex = received_hash_bytes.decode('ascii', errors='ignore')
+            
+            # 检查是否匹配任一UUID格式
+            if received_hash_hex != expected_hash_hex1 and received_hash_hex != expected_hash_hex2:
+                return False
+            
+            offset = 56
+            if first_msg[offset:offset+2] == b'\r\n':
+                offset += 2
+            
+            cmd = first_msg[offset]
+            if cmd != 1:
+                return False
+            offset += 1
+            
+            atyp = first_msg[offset]
+            offset += 1
+            
+            # 解析地址
+            host = ''
+            if atyp == 1:  # IPv4
+                host = '.'.join(str(b) for b in first_msg[offset:offset+4])
+                offset += 4
+            elif atyp == 3:  # 域名
+                host_len = first_msg[offset]
+                offset += 1
+                host = first_msg[offset:offset+host_len].decode()
+                offset += host_len
+            elif atyp == 4:  # IPv6
+                host = ':'.join(f'{(first_msg[j] << 8) + first_msg[j+1]:04x}' 
+                              for j in range(offset, offset+16, 2))
+                offset += 16
+            else:
+                return False
+            
+            port = struct.unpack('!H', first_msg[offset:offset+2])[0]
+            offset += 2
+            
+            if first_msg[offset:offset+2] == b'\r\n':
+                offset += 2
+            
+            if is_blocked_domain(host):
+                await websocket.close()
+                return False
+            
+            # 连接目标
+            resolved_host = await resolve_host(host)
+            
+            try:
+                reader, writer = await asyncio.open_connection(resolved_host, port)
+                
+                if offset < len(first_msg):
+                    writer.write(first_msg[offset:])
+                    await writer.drain()
+                
+                async def forward_ws_to_tcp():
+                    try:
+                        async for msg in websocket:
+                            if msg.type == aiohttp.WSMsgType.BINARY:
+                                writer.write(msg.data)
+                                await writer.drain()
+                    except:
+                        pass
+                    finally:
+                        writer.close()
+                        await writer.wait_closed()
+                
+                async def forward_tcp_to_ws():
+                    try:
+                        while True:
+                            data = await reader.read(4096)
+                            if not data:
+                                break
+                            await websocket.send_bytes(data)
+                    except:
+                        pass
+                
+                await asyncio.gather(
+                    forward_ws_to_tcp(),
+                    forward_tcp_to_ws()
+                )
+                
+            except Exception as e:
+                if DEBUG:
+                    logger.error(f"Connection error: {e}")
+            
+            return True
+            
+        except Exception as e:
+            if DEBUG:
+                logger.error(f"Tro handler error: {e}")
+            return False
+    
+    async def handle_shadowsocks(self, websocket, first_msg: bytes) -> bool:
+        """处理ss协议"""
+        try:
+            if len(first_msg) < 7:
+                return False
+            
+            offset = 0
+            atyp = first_msg[offset]
+            offset += 1
+            
+            # 解析地址
+            host = ''
+            if atyp == 1:  # IPv4
+                if offset + 4 > len(first_msg):
+                    return False
+                host = '.'.join(str(b) for b in first_msg[offset:offset+4])
+                offset += 4
+            elif atyp == 3:  # 域名
+                if offset >= len(first_msg):
+                    return False
+                host_len = first_msg[offset]
+                offset += 1
+                if offset + host_len > len(first_msg):
+                    return False
+                host = first_msg[offset:offset+host_len].decode()
+                offset += host_len
+            elif atyp == 4:  # IPv6
+                if offset + 16 > len(first_msg):
+                    return False
+                host = ':'.join(f'{(first_msg[j] << 8) + first_msg[j+1]:04x}' 
+                              for j in range(offset, offset+16, 2))
+                offset += 16
+            else:
+                return False
+            
+            if offset + 2 > len(first_msg):
+                return False
+            port = struct.unpack('!H', first_msg[offset:offset+2])[0]
+            offset += 2
+            
+            if is_blocked_domain(host):
+                await websocket.close()
+                return False
+            
+            # 连接目标
+            resolved_host = await resolve_host(host)
+            
+            try:
+                reader, writer = await asyncio.open_connection(resolved_host, port)
+                
+                if offset < len(first_msg):
+                    writer.write(first_msg[offset:])
+                    await writer.drain()
+                
+                async def forward_ws_to_tcp():
+                    try:
+                        async for msg in websocket:
+                            if msg.type == aiohttp.WSMsgType.BINARY:
+                                writer.write(msg.data)
+                                await writer.drain()
+                    except:
+                        pass
+                    finally:
+                        writer.close()
+                        await writer.wait_closed()
+                
+                async def forward_tcp_to_ws():
+                    try:
+                        while True:
+                            data = await reader.read(4096)
+                            if not data:
+                                break
+                            await websocket.send_bytes(data)
+                    except:
+                        pass
+                
+                await asyncio.gather(
+                    forward_ws_to_tcp(),
+                    forward_tcp_to_ws()
+                )
+                
+            except Exception as e:
+                if DEBUG:
+                    logger.error(f"Connection error: {e}")
+            
+            return True
+            
+        except Exception as e:
+            if DEBUG:
+                logger.error(f"Shadowsocks handler error: {e}")
+            return False
+
+async def websocket_handler(request):
+    ws = web.WebSocketResponse()
+    await ws.prepare(request)
+    CUUID = UUID.replace('-', '')
+    path = request.path
+    
+    if f'/{WSPATH}' not in path:
+        await ws.close()
+        return ws
+    
+    proxy = ProxyHandler(CUUID)
+    
+    try:
+        first_msg = await asyncio.wait_for(ws.receive(), timeout=5)
+        if first_msg.type != aiohttp.WSMsgType.BINARY:
+            await ws.close()
+            return ws
+        
+        msg_data = first_msg.data
+        
+        # 尝试VLS
+        if len(msg_data) > 17 and msg_data[0] == 0:
+            if await proxy.handle_vless(ws, msg_data):
+                return ws
+        
+        # 尝试Tro
+        if len(msg_data) >= 58:
+            if await proxy.handle_trojan(ws, msg_data):
+                return ws
+        
+        # 尝试ss
+        if len(msg_data) > 0 and msg_data[0] in (1, 3, 4):
+            if await proxy.handle_shadowsocks(ws, msg_data):
+                return ws
+        
+        await ws.close()
+        
+    except asyncio.TimeoutError:
+        await ws.close()
+    except Exception as e:
+        if DEBUG:
+            logger.error(f"WebSocket handler error: {e}")
+        await ws.close()
+    
+    return ws
+
+async def http_handler(request):
+    if request.path == '/':
+        try:
+            with open('index.html', 'r', encoding='utf-8') as f:
+                content = f.read()
+            return web.Response(text=content, content_type='text/html')
+        except:
+            return web.Response(text='Hello world!', content_type='text/html')
+    
+    elif request.path == f'/{SUB_PATH}':
+        await get_isp()
+        await get_ip()
+        
+        name_part = f"{NAME}-{ISP}" if NAME else ISP
+        tls_param = 'tls' if Tls == 'tls' else 'none'
+        ss_tls_param = 'tls;' if Tls == 'tls' else ''
+        
+        # 生成配置链接
+        vless_url = f"vless://{UUID}@{CurrentDomain}:{CurrentPort}?encryption=none&security={tls_param}&sni={CurrentDomain}&fp=chrome&type=ws&host={CurrentDomain}&path=%2F{WSPATH}#{name_part}"
+        trojan_url = f"trojan://{UUID}@{CurrentDomain}:{CurrentPort}?security={tls_param}&sni={CurrentDomain}&fp=chrome&type=ws&host={CurrentDomain}&path=%2F{WSPATH}#{name_part}"
+        
+        ss_method_password = base64.b64encode(f"none:{UUID}".encode()).decode()
+        ss_url = f"ss://{ss_method_password}@{CurrentDomain}:{CurrentPort}?plugin=v2ray-plugin;mode%3Dwebsocket;host%3D{CurrentDomain};path%3D%2F{WSPATH};{ss_tls_param}sni%3D{CurrentDomain};skip-cert-verify%3Dtrue;mux%3D0#{name_part}"
+        
+        subscription = f"{vless_url}\n{trojan_url}\n{ss_url}"
+        base64_content = base64.b64encode(subscription.encode()).decode()
+        
+        return web.Response(text=base64_content + '\n', content_type='text/plain')
+    
+    return web.Response(status=404, text='Not Found\n')
+
+def get_download_url():
+    import platform
+    arch = platform.machine()
+    
+    if 'arm' in arch.lower() or 'aarch64' in arch.lower():
+        if not NEZHA_PORT:
+            return 'https://arm64.eooce.com/v1'
+        else:
+            return 'https://arm64.eooce.com/agent'
+    else:
+        if not NEZHA_PORT:
+            return 'https://amd64.eooce.com/v1'
+        else:
+            return 'https://amd64.eooce.com/agent'
+
+async def download_file():
+    if not NEZHA_SERVER and not NEZHA_KEY:
+        return
+    
+    try:
+        url = get_download_url()
+        async with aiohttp.ClientSession() as session:
+            async with session.get(url) as resp:
+                if resp.status == 200:
+                    content = await resp.read()
+                    with open('npm', 'wb') as f:
+                        f.write(content)
+                    os.chmod('npm', 0o755)
+                    logger.info('✅ npm downloaded successfully')
+    except Exception as e:
+        logger.error(f'Download failed: {e}')
+
+async def run_nezha():
+    try:
+        result = subprocess.run(['ps', 'aux'], capture_output=True, text=True)
+        if './npm' in result.stdout and '[n]pm' in result.stdout:
+            logger.info('npm is already running, skip...')
+            return
+    except:
+        pass
+    
+    # 等待文件下载完成
+    await download_file()
+    
+    command = ''
+    tls_ports = ['443', '8443', '2096', '2087', '2083', '2053']
+    if NEZHA_SERVER and NEZHA_PORT and NEZHA_KEY:
+        nezha_tls = '--tls' if NEZHA_PORT in tls_ports else ''
+        command = f'nohup ./npm -s {NEZHA_SERVER}:{NEZHA_PORT} -p {NEZHA_KEY} {nezha_tls} --disable-auto-update --report-delay 4 --skip-conn --skip-procs >/dev/null 2>&1 &'
+    elif NEZHA_SERVER and NEZHA_KEY:
+        if not NEZHA_PORT:
+            port = NEZHA_SERVER.split(':')[-1] if ':' in NEZHA_SERVER else ''
+            nz_tls = 'true' if port in tls_ports else 'false'
+            config = f"""client_secret: {NEZHA_KEY}
+debug: false
+disable_auto_update: true
+disable_command_execute: false
+disable_force_update: true
+disable_nat: false
+disable_send_query: false
+gpu: false
+insecure_tls: true
+ip_report_period: 1800
+report_delay: 4
+server: {NEZHA_SERVER}
+skip_connection_count: true
+skip_procs_count: true
+temperature: false
+tls: {nz_tls}
+use_gitee_to_upgrade: false
+use_ipv6_country_code: false
+uuid: {UUID}"""
+
+            with open('config.yaml', 'w') as f:
+                f.write(config)
+
+        command = f'nohup ./npm -c config.yaml >/dev/null 2>&1 &'
+    else:
+        return
+    
+    try:
+        subprocess.Popen(command, shell=True, executable='/bin/bash')
+        logger.info('✅ nz started successfully')
+    except Exception as e:
+        logger.error(f'Error running nz: {e}')
+
+async def add_access_task():
+    if not AUTO_ACCESS or not DOMAIN:
+        return
+    
+    full_url = f"https://{DOMAIN}/{SUB_PATH}"
+    try:
+        async with aiohttp.ClientSession() as session:
+            await session.post("https://oooo.serv00.net/add-url",
+                             json={"url": full_url},
+                             headers={'Content-Type': 'application/json'})
+        logger.info('Automatic Access Task added successfully')
+    except:
+        pass
+
+def cleanup_files():
+    for file in ['npm', 'config.yaml']:
+        try:
+            if os.path.exists(file):
+                os.remove(file)
+        except:
+            pass
+
+async def main():
+    actual_port = PORT
+    
+    # 检查端口是否可用，如果不可用则查找可用端口
+    if not is_port_available(actual_port):
+        logger.warning(f"Port {actual_port} is already in use, finding available port...")
+        new_port = find_available_port(actual_port + 1)
+        if new_port:
+            actual_port = new_port
+            logger.info(f"Using port {actual_port} instead of {PORT}")
+        else:
+            logger.error("No available ports found")
+            sys.exit(1)
+    
+    app = web.Application()
+    
+    # 路由
+    app.router.add_get('/', http_handler)
+    app.router.add_get(f'/{SUB_PATH}', http_handler)
+    app.router.add_get(f'/{WSPATH}', websocket_handler)
+    
+    # 启动服务
+    runner = web.AppRunner(app)
+    await runner.setup()
+    site = web.TCPSite(runner, '0.0.0.0', actual_port)
+    await site.start()
+    logger.info(f"✅ server is running on port {actual_port}")
+    asyncio.create_task(run_nezha())
+    async def delayed_cleanup():
+        await asyncio.sleep(180)
+        cleanup_files()
+    
+    asyncio.create_task(delayed_cleanup())
+    
+    await add_access_task()
+    
+    try:
+        await asyncio.Future()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        await runner.cleanup()
+
+if __name__ == '__main__':
+    try:
+        asyncio.run(main())
+    except KeyboardInterrupt:
+        print("\nServer stopped by user")
+        cleanup_files()
